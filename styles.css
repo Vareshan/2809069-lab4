@@ -22,7 +22,7 @@
     display: grid; /* or display: flex */
     
     /* Additional layout properties */
-    color: magenta;
+    color: black;
 }
 
 .error {

@@ -29,7 +29,23 @@ async function searchCountry(countryName) {
         <img src="${country.flags.svg}" alt="${country.name.common} flag">
         `;
         // Fetch bordering countries
+        if(!country.borders || country.borders.length === 0){
+            bcountries.innerHTML = `<p>No bordering countries</p>`;
+            return;
+        }
+        for(const code of country.borders){
+            const borderResponse = await fetch(`https://restcountries.com/v3.1/alpha/${code}`);
+            if(!borderResponse.ok){
+                continue;
+            }
+            const borderData = await borderResponse.json();
+            const borderCountry = borderData[0];
+
+            bcountries.innerHTML += `<p>$(borderCountry.name.common)</p?
+            img src = "${borderCountry.flags.svg}" alt= "${borderCountry.name.common}flag" width ="80">`;
+        }
         // Update bordering countries section
+        
     } catch (error) {
         // Show error message
         err.innerText = error;
