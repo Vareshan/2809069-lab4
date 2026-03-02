@@ -1,6 +1,12 @@
 .spinner {
     /* Your styling */
     animation: spin 1s linear infinite; /* Required */
+    width: 40px;
+    height: 40px;
+    border: 6px solid magenta;
+    border-top: 6px solid aqua;
+    border-radius: 50%;
+    margin: 40px auto;
 }
 
 @keyframes spin {
@@ -9,18 +15,27 @@
 }
 
 .country-card{
-
+    background-color: rgb(156, 252, 252);
+    text-align: center;
 }
 .border-grid {
     display: grid; /* or display: flex */
+    
     /* Additional layout properties */
+    color: magenta;
 }
 
 .error {
     color: red;
     /* Additional styling */
 }
-
+#heading{
+    text-align: center;
+    color: black;
+}
+.search-container{
+    text-align: center;
+}
 .hidden {
     display: none;
 }
