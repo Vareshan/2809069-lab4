@@ -41,8 +41,8 @@ async function searchCountry(countryName) {
             const borderData = await borderResponse.json();
             const borderCountry = borderData[0];
 
-            bcountries.innerHTML += `<p>$(borderCountry.name.common)</p?
-            img src = "${borderCountry.flags.svg}" alt= "${borderCountry.name.common}flag" width ="80">`;
+            bcountries.innerHTML += `<p>${borderCountry.name.common}</p>
+            <img src = "${borderCountry.flags.svg}" alt= "${borderCountry.name.common}flag" width ="80">`;
         }
         // Update bordering countries section
         

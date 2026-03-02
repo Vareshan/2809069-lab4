@@ -19,7 +19,7 @@
     text-align: center;
 }
 .border-grid {
-    display: grid; /* or display: flex */
+    display: flexbox; /* or display: flex */
     
     /* Additional layout properties */
     color: black;
