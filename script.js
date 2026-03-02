@@ -41,8 +41,8 @@ async function searchCountry(countryName) {
             const borderData = await borderResponse.json();
             const borderCountry = borderData[0];
 
-            bcountries.innerHTML += `<p>${borderCountry.name.common}</p>
-            <img src = "${borderCountry.flags.svg}" alt= "${borderCountry.name.common}flag" width ="80">`;
+            bcountries.innerHTML += `<article class = "border-item"><p>${borderCountry.name.common}</p>
+            <img src = "${borderCountry.flags.svg}" alt= "${borderCountry.name.common}flag" width ="80"></article>`;
         }
         // Update bordering countries section
         
@@ -59,4 +59,11 @@ async function searchCountry(countryName) {
 btnSearch.addEventListener('click', () => {
     const country = document.getElementById('country-input').value;
     searchCountry(country);
+});
+
+inputbox.addEventListener('keydown', function(event){
+    if(event.key === 'Enter'){
+        const country = document.getElementById('country-input').value;
+        searchCountry(country);
+    }
 });
